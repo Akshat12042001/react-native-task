@@ -16,6 +16,7 @@ const persistConfig = {
   key: 'root',
   blacklist: [],
   storage: AsyncStorage,
+  whitelist: ['users'],
 };
 
 const persistedReducer = persistReducer(persistConfig, rootReducer);

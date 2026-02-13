@@ -13,5 +13,4 @@ export default {
   headerStyleInterpolator: HeaderStyleInterpolators.forSlideLeft,
   cardStyleInterpolator: CardStyleInterpolators.forHorizontalIOS,
   gestureEnabled: false,
-  // gestureDirection: 'horizontal',
 };
